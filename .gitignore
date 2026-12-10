@@ -1,0 +1,9 @@
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+certbot/
+letsencrypt/
+*.log
+.DS_Store
